@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "oxlint": "^1.99.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "vite": "^7.3.8"
+  },
+  "scripts": {
+    "dev": "vite --strictPort",
+    "lint": "oxlint src",
+    "build": "vite build"
+  }
+}
