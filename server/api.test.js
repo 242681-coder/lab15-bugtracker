@@ -34,4 +34,3 @@ test('create, replace, move and delete',async()=>{
  assert.equal((await call(path,'DELETE')).status,204)
  assert.equal((await call(path)).status,404)
 })
-test('CI demonstration',()=>assert.equal(1,2))
